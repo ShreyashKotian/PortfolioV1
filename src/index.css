@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Outfit:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-neon-cyan: #22d3ee;
+  --color-neon-purple: #bc13fe;
+  --color-dark-deep: #050505;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-deep text-slate-200 antialiased overflow-x-hidden;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-6 sm:p-8 transition-all duration-500 hover:border-white/20;
+}
+
+.section-label {
+  @apply text-[9px] sm:text-[10px] uppercase tracking-[0.3em] font-mono text-neon-cyan mb-3 block opacity-80;
+}
+
+.massive-heading {
+  @apply text-5xl sm:text-7xl lg:text-[110px] xl:text-[130px] leading-[0.85] font-black tracking-tighter uppercase transition-all duration-700;
+}
+
+.pill-button {
+  @apply px-6 sm:px-8 py-3 rounded-full text-[10px] sm:text-[11px] font-black uppercase tracking-[0.2em] transition-all duration-300 active:scale-95 text-center;
+}
+
+.responsive-container {
+  @apply px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto;
+}
+
+.sub-heading {
+  @apply text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tighter uppercase;
+}
