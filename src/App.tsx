@@ -14,6 +14,7 @@ import Experience from './sections/Experience';
 import Education from './sections/Education';
 import Contact from './sections/Contact';
 import Footer from './components/Footer';
+import Chatbot from './components/Chatbot';
 
 export default function App() {
   const { scrollYProgress } = useScroll();
@@ -60,6 +61,7 @@ export default function App() {
       </main>
       
       <Footer />
+      <Chatbot />
     </div>
   );
 }

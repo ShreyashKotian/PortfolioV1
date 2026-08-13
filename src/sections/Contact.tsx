@@ -95,7 +95,7 @@ export default function Contact() {
                   type="text"
                   autoComplete="name"
                   className="w-full bg-white/5 border-b border-white/10 px-0 py-3 text-slate-100 focus:outline-none focus:border-neon-cyan transition-colors font-medium text-lg"
-                  placeholder="John Doe"
+                  placeholder=" John Doe"
                 />
                 <ValidationError prefix="Name" field="name" errors={state.errors} className="text-xs text-red-500 font-mono" />
               </div>
@@ -108,7 +108,7 @@ export default function Contact() {
                   type="email"
                   autoComplete="email"
                   className="w-full bg-white/5 border-b border-white/10 px-0 py-3 text-slate-100 focus:outline-none focus:border-neon-cyan transition-colors font-medium text-lg"
-                  placeholder="john@example.com"
+                  placeholder=" john@example.com"
                 />
                 <ValidationError prefix="Email" field="email" errors={state.errors} className="text-xs text-red-500 font-mono" />
               </div>
@@ -121,7 +121,7 @@ export default function Contact() {
                 name="message"
                 rows={4}
                 className="w-full bg-white/5 border-b border-white/10 px-0 py-3 text-slate-100 focus:outline-none focus:border-neon-cyan transition-colors resize-none font-medium text-lg"
-                placeholder="Type your Requirements here ........."
+                placeholder=" Type your message here ........."
               />
               <ValidationError prefix="Message" field="message" errors={state.errors} className="text-xs text-red-500 font-mono" />
             </div>

@@ -6,8 +6,8 @@ import * as THREE from 'three';
 function StarBackground() {
   const ref = useRef<THREE.Group>(null);
   
-  // Generating random points for field
-  const sphere = Float32Array.from({ length: 5000 }, () => (Math.random() - 0.5) * 10);
+  // Generating random points for field (5000 points * 3 coordinates)
+  const sphere = Float32Array.from({ length: 5000 * 3 }, () => (Math.random() - 0.5) * 10);
 
   useFrame((state, delta) => {
     if (ref.current) {
